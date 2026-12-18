@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3eb;
+    color: #26352c;
+    line-height: 1.8;
+}
+
+header {
+    background: #174b35;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e5bd59;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(#123c2dcc, #123c2dcc),
+        url("https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.main-btn,
+button {
+    display: inline-block;
+    background: #d4a83e;
+    color: #173b2b;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main-btn:hover,
+button:hover {
+    background: #efc95f;
+}
+
+.sites-section,
+#scanner,
+#about {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: #174b35;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#searchInput {
+    width: 90%;
+    max-width: 500px;
+    padding: 14px;
+    margin: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#sitesContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+.site-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    margin-bottom: 20px;
+
+}
+
+.site-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.site-card h3 {
+    color: #174b35;
+    margin: 12px 0;
+}
+
+#reader {
+    width: 100%;
+    max-width: 400px;
+    margin: 25px auto;
+}
+
+#about {
+    background: #e8eee8;
+}
+
+footer {
+    background: #174b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+}
+/* تصميم صفحة تفاصيل الأثر */
+
+.details-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.details-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000020;
+    text-align: right;
+}
+
+.details-card .site-image {
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    background: #f5f3eb;
+    border-radius: 12px;
+}
+
+.details-card h2 {
+    color: #285c3b;
+    font-size: 30px;
+}
+
+.details-card h3 {
+    color: #a88736;
+}
+
+.details-card p {
+    font-size: 18px;
+    line-height: 2;
+}
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 12px 22px;
+    background: #285c3b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+
+}
+/* تنسيق أقسام المعلومات التاريخية */
+
+.details-card section {
+    background: #f7f8f3;
+    padding: 20px;
+    margin-top: 20px;
+    border-right: 5px solid #b18a3b;
+    border-radius: 10px;
+}
+
+.details-card section h2 {
+    color: #285c3b;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.details-card section p {
+    color: #444;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* تحسين العرض على الهاتف */
+
+@media (max-width: 600px) {
+    .details-container {
+        width: 94%;
+    }
+
+    .details-card {
+        padding: 15px;
+    }
+
+    .details-card .site-image {
+        height: 260px;
+    }
+
+    .details-card section {
+        padding: 14px;
+    }
+}
